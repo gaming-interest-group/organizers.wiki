@@ -7,7 +7,7 @@ Orders are more-or-less set in advance.
 ## Rotation Notation
 
 * Category (Specific place [menu](_))
-  - Ordering Note
+  - (Ordering Note)
   - First Item
   - Second Item
   - Third Item
@@ -17,7 +17,7 @@ Orders are more-or-less set in advance.
 # Current Rotation
 
 * Pizza (Dominos [menu](https://www.dominos.com/en/))
-  - Ordered with 2+ mediums for 5.99 online coupon
+  - (Ordered with 2+ mediums for 5.99 online coupon)
   - Medium Thin Crust, BBQ Sauce, Bacon, Chicken
   - Medium, Pepperoni, Sausage
   - Medium, Light Alfredo, Bacon, Red Onions
