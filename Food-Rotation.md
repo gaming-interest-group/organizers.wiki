@@ -4,6 +4,15 @@ You can request a new place be added to the rotation.
 
 Orders are more-or-less set in advance.
 
+## Rotation Notation
+
+* Category (Specific place [menu](_))
+  - First Item
+  - Second Item
+  - Third Item
+  - Fourth Item
+  - **4** Fifth Item (cutoff for 4 people)
+
 # Current Rotation
 
 * Pizza (Dominos)
@@ -11,7 +20,7 @@ Orders are more-or-less set in advance.
   - Medium, Pepperoni, Sausage
   - Medium, Light Alfredo, Bacon, Red Onions
   - Medium Thin Crust, Roasted Red Peppers, 1/2 Garlic, 1/2 Mushroom
-  - Parmesan Breadsticks
+  - **7** Parmesan Breadsticks
 
 # Possible Additions
 * Mediterranean
