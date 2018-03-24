@@ -11,7 +11,7 @@ Orders are more-or-less set in advance.
   - Second Item
   - Third Item
   - Fourth Item
-  - **4** Fifth Item (cutoff for 4 people)
+  - **[4]** Fifth Item (cutoff for 4 people)
 
 # Current Rotation
 
@@ -20,7 +20,7 @@ Orders are more-or-less set in advance.
   - Medium, Pepperoni, Sausage
   - Medium, Light Alfredo, Bacon, Red Onions
   - Medium Thin Crust, Roasted Red Peppers, 1/2 Garlic, 1/2 Mushroom
-  - **7** Parmesan Breadsticks
+  - **[7]** Parmesan Breadsticks
 
 # Possible Additions
 * Mediterranean
