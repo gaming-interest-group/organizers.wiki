@@ -18,8 +18,9 @@ Orders are more-or-less set in advance.
 
 * Pizza (Dominos [menu](https://www.dominos.com/en/))
   - (Ordered with 2+ mediums for 5.99 online coupon)
-  - Medium Thin Crust, BBQ Sauce, Bacon, Chicken
+  - Medium, Cheesy Cheese with Cheese
   - Medium, Pepperoni, Sausage
+  - Medium Thin Crust, BBQ Sauce, Bacon, Chicken
   - Medium, Light Alfredo, Bacon, Red Onions
   - Medium Thin Crust, Roasted Red Peppers, 1/2 Garlic, 1/2 Mushroom
   - **[7]** Parmesan Breadsticks
