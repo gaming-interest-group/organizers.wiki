@@ -7,6 +7,11 @@ Orders are more-or-less set in advance.
 # Current Rotation
 
 * Pizza (Dominos)
+  - Medium Thin Crust, BBQ Sauce, Bacon, Chicken
+  - Medium, Pepperoni, Sausage
+  - Medium, Light Alfredo, Bacon, Red Onions
+  - Medium Thin Crust, Roasted Red Peppers, 1/2 Garlic, 1/2 Mushroom
+  - Parmesan Breadsticks
 
 # Possible Additions
 * Mediterranean
