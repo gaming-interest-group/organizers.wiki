@@ -1,8 +1,12 @@
 ## Private
 * [Craig's Place](https://goo.gl/maps/WHzzhZCc3e92) - Kitchen, bathroom, lots of available wall space (projectors), seats 8+, _few furnishings, parking is a roll of the dice_
 * David's Place - Kitchen, bathroom, projector, seats 7
+* [Daniel's Place](https://goo.gl/maps/1q5BmcMZ4zF) - Kitchen, bathroom, large TV with existing couch multiplayer setup, downtown Seattle parking.  Can seat ~5-6 for a board game + ~4 for couch multiplayer; somewhat expandable (but cramped)
 ## Public
-* [AFK Tavern](https://goo.gl/maps/HVH1Etnc6Us) - Large group tables, food & drink menu, no reservation required (groups <8), freeplay consoles, board game library, usable TVs, _super popular (LOUD, limited seating), no projector space, "bum-fuck Everett"_
-* [Cielo 31st Floor](https://goo.gl/maps/1q5BmcMZ4zF2) - Multiple discrete conference rooms, free, two kitchens, TV lounge, seats various, _can be reserved at cost, availability not guaranteed_
+* [AFK Tavern](https://goo.gl/maps/HVH1Etnc6Us) - Large group tables, food & drink menu, no reservation required (groups <8), freeplay consoles, board game library, usable TVs, _super popular (LOUD, limited seating), no projector space, "bum-fuck Everett"
+* [Cielo](https://goo.gl/maps/1q5BmcMZ4zF2) - _Restricted access, needs a resident (Kirsten or Daniel) or fob to grant access or move between any of the below areas_
+  * [Floor 31] - Private dining space and attached kitchen (seats 8 with light trickery) plus nearby couch and medium-sized TV, and a more open dining area with a second kitchen and several 2-4 person tables.  _First-come-first-served, each dining+kitchen area can be reserved for a substantial_
+  * [Floor 1 Conference Room] - Conference Room w/ TV, seats 8.  _Bathrooms are outside the access control; anyone using them will need to be let back in.  No kitchen/fridge space/etc._  Possible fallback if Floor 31 in use.
+  * [Floor 1 Gaming Room] - Two existing console+TV setups (possibly hijackable) w/ couch, large round ~4 person table, kitchen, shuffleboard and pool tables.  _Bathrooms outside of access control.  No large boardgaming space._  Possible fallback if Floor 31 in use.
 * [Tap House Grill](http://taphousegrill.com/event-space/) - Multiple room options, no up-front fee, food & drink menu, seats 15+ (BIG groups), _food/drink order minimum, requires prior reservation_
-* [Verne & Wells Club](http://www.vnw.club/vnw.html) - Multiple discrete rooms, free snacks and NA drinks, board game library, console game library, _requires membership (expensive), limited guest count, "bum-fuck Egypt" (northern Kirkland)_
+* [Verne & Wells Club](http://www.vnw.club/vnw.html) - Open board gaming area w/ extensive library, open console gaming area w/ library, multiple discrete rooms (free to reserve w/ premium membership), free snacks and NA drinks, _Requires a host w/ membership ($45/mo basic or $95/mo premium), $5 per guest after first 3 (first 1 if basic), "bum-fuck Egypt" (northern Kirkland), venue has pre-existing recurring Sunday 4pm-10pm gaming event_
