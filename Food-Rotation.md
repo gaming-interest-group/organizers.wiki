@@ -26,6 +26,14 @@ Orders are more-or-less set in advance.
   - **[7]** Parmesan Breadsticks
 
 # Possible Additions
+* Burritos (Chipotle [menu](https://chipotle.olo.com/menu/chipotle-dt-seattle-2))
+  - (8.75 per person, 6 person minimum, chips/salsa included)
+  - Chicken
+  - Steak
+  - Carnitas
+  - Barbacoa
+  - Veggie
+  - Sofritas
 * Mediterranean
 * Subs
 * Costco
