@@ -2,3 +2,4 @@
   - Space for 15+
   - Food minimums
   - Contact in advance
+  - Colossal beer menu
