@@ -1,0 +1,6 @@
+## Private
+* David's Place - Kitchen, bathroom, projector, seats 7
+* [Craig's Place](https://goo.gl/maps/WHzzhZCc3e92) - Kitchen, bathroom, seats 8+
+## Public
+* [Tap House Grill](http://taphousegrill.com/event-space/) - Multiple room options, seats 15+ (BIG groups), no up-front fee
+* [Cielo 31st Floor](https://goo.gl/maps/1q5BmcMZ4zF2) - Multiple discrete conference rooms, two kitchens, TV lounge, seats various
