@@ -1,5 +1,5 @@
 ## Private
-* [Craig's Place](https://goo.gl/maps/WHzzhZCc3e92) - Kitchen, bathroom, lots of available wall space (projectors), seats 8+, _few furnishings_
+* [Craig's Place](https://goo.gl/maps/WHzzhZCc3e92) - Kitchen, bathroom, lots of available wall space (projectors), seats 8+, _few furnishings, parking is a roll of the dice_
 * David's Place - Kitchen, bathroom, projector, seats 7
 ## Public
 * [AFK Tavern](https://goo.gl/maps/HVH1Etnc6Us) - Large group tables, food & drink menu, no reservation required (groups <8), freeplay consoles, board game library, usable TVs, _super popular (LOUD, limited seating), no projector space, "bum-fuck Everett"_
